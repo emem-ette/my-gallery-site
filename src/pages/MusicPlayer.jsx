@@ -1,4 +1,3 @@
-
 import React, { useRef, useState, useEffect } from "react";
 import galleryMusic from "../assets/Take-Five.mp3";
 

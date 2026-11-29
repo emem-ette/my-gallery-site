@@ -1,6 +1,5 @@
-
 import { useState } from "react";
-
+import paintingCategoryImage from "../images/mum-child.jpg";
 // =====================================================
 // PAINTINGS COLLECTION — 50 ARTWORKS
 // Replace the sample details and image paths with the
@@ -74,7 +73,7 @@ export default function Shop() {
             <div className="aspect-[4/5] sm:aspect-[16/9] overflow-hidden bg-gray-100">
 
               <img
-                src="/src/images/mum-child.jpg"
+                src= {paintingCategoryImage}
                 alt="Gemini Arts Gallery painting collection"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
               />

@@ -1,5 +1,4 @@
- 
-import React, { useState, useEffect } from "react";
+ import React, { useState, useEffect } from "react";
 import quatroString from "../images/quatro-string.jpeg";
 import searchForFreedom from "../images/search-for-freedom.jpeg";
 import oldWineNewSkin from "../images/old-wine.jpeg";
