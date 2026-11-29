@@ -10,7 +10,7 @@ export default function Artists() {
         className="bg-white py-24 sm:py-32 md:py-40 lg:py-20 xl:py-56 2xl:py-64 px-4 sm:px-6 md:px-8 lg:px-12"
       >
         {/* Section Title */}
-        <h2 className=" font-barlow font-extralight text-[16px] sm:text-[18px] md:text-[20px] lg:text-[22px] xl:text-[24px] 2xl:text-[26px] px-2 sm:px-4 md:px-6 py-4 sm:py-6 md:py-8  mb-12">
+        <h2 className=" font-barlow font-extralight text-[16px] sm:text-[18px] md:text-[20px] lg:text-[22px] xl:text-[24px] 2xl:text-[26px] px-2 sm:px-4 md:px-6 py-0 sm:py-0 md:py-0  mb-12">
           ARTISTS
         </h2>
 

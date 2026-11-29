@@ -5,6 +5,8 @@ import About from "./pages/about1";
 import Artists from "./pages/artists/artists1"; // check this path
 import SamsonAkinnire from "./pages/artists/samson-akinnire";
 import SamsonAkinnireExhibition from "./pages/artists/samson-akinnire-exhibition";
+import AgemoFrancis from "./pages/artists/agemo-francis";
+import AgemoFrancisExhibition from "./pages/artists/agemoFrancisExhibition"
 import AsholasaDaniel from "./pages/artists/asholasa-daniel";
 import AsholasaDanielExhibition from "./pages/artists/asholasa-daniel-exhibition"
 import MeritBlessingAfegbua from "./pages/artists/merit-blessing";
@@ -22,16 +24,18 @@ import MusicPlayer from "./pages/MusicPlayer";
 function App() {
   return (
     <BrowserRouter>
-    <MusicPlayer /> {/* This will always render */}
+    *<MusicPlayer /> {/* This will always render */}
 
       <Navbar />
-      <div className="min-h-screen bg-white text-black pt-20">
+      <div className="min-h-screen bg-white text-black">
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
           <Route path="/artists" element={<Artists />} />
            <Route path="/artist/samson-akinnire" element={<SamsonAkinnire />} />
            <Route path="artist/samson-akinnire/exhibition" element = {<SamsonAkinnireExhibition />} />
+           <Route path="artist/agemo-francis" element = {<AgemoFrancis />} />
+            <Route path="/artist/agemo-francis/exhibition" element={<AgemoFrancisExhibition />}/>
            <Route path="/artist/asholasa-daniel" element={<AsholasaDaniel />} />
            <Route path="/artist/asholasa-daniel/exhibition" element={<AsholasaDanielExhibition />}/>
 <Route path="/artist/merit-blessing-afegbua" element={<MeritBlessingAfegbua />} />
