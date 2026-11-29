@@ -1,6 +1,6 @@
 
 import React, { useRef, useState, useEffect } from "react";
-import galleryMusic from "../assets/take-five.mp3";
+import galleryMusic from "../assets/Take-Five.mp3";
 
 const MusicPlayer = () => {
   const audioRef = useRef(null);
